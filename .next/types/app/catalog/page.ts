@@ -1,4 +1,4 @@
-// File: /Users/emilsoghoyan/Desktop/Новая папка 2/doors-shop24/src/app/catalog/page.tsx
+// File: /Users/emilsoghoyan/Desktop/doors-shop/doors-shop24/src/app/catalog/page.tsx
 import * as entry from '../../../../src/app/catalog/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
