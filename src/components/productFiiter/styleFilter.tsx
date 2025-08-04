@@ -12,6 +12,7 @@ const styles = [
   "Классический",
   "Лофт",
   "Скандинавский",
+  "Все",
 ];
 interface styleP {
   selectedStyle: string;

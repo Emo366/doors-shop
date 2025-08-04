@@ -18,11 +18,19 @@ export default function productCard({ product }: Props) {
       }}
     >
       <Box sx={{ position: "relative", height: 380 }}>
-        <Image
+        <img
           src={product.image}
           alt={product.name}
-          fill
-          style={{ objectFit: "cover" }}
+          style={{
+            position: "absolute",
+            height: "100%",
+            width: "100%",
+            top: 0,
+            right: 0,
+            bottom: 0,
+            objectFit: "cover",
+            color: "transparent",
+          }}
         />
       </Box>
 

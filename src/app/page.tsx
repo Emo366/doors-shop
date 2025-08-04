@@ -7,8 +7,8 @@ import { FiShield, FiTruck, FiTool, FiMessageCircle } from "react-icons/fi";
 export default function Home() {
   return (
     <div className="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+      <Header />
       <div className="layout-container flex h-full grow flex-col">
-  
         <main className="flex-grow">
           {/* Hero Section */}
           <section className="relative py-24 md:py-32 text-center flex items-center justify-center">
@@ -292,8 +292,8 @@ export default function Home() {
             </div>
           </section>
         </main>
-     
       </div>
+      <Footer />
     </div>
   );
 }

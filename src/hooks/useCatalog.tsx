@@ -5,15 +5,34 @@ export const useCatalog = (
   sortOption: string,
   priceRange: number[],
   currentPage: number,
-  selectedStyle: string
+  selectedStyle: string,
+  selectedMaterial: string
 ) => {
   const filtered = products.filter((p) => {
     const priceMatch =
       Number.parseInt(p.price.replace(/\s/g, "")) >= priceRange[0] &&
       Number.parseInt(p.price.replace(/\s/g, "")) <= priceRange[1];
 
-    const styleMatch = selectedStyle ? p.style === selectedStyle : true;
-    return priceMatch && styleMatch;
+    let styleMatch;
+    if (selectedStyle === "Все") {
+      styleMatch = true;
+    } else if (selectedMaterial === "") {
+      styleMatch = true;
+    } else if (selectedStyle === p.style) {
+      styleMatch = true;
+    }
+    let materialMatch;
+
+    if (selectedMaterial === "Все") {
+      materialMatch = true;
+      console.log(selectedMaterial);
+    } else if (selectedMaterial === "") {
+      materialMatch = true;
+    } else if (selectedMaterial === p.material) {
+      materialMatch = true;
+    }
+
+    return priceMatch && styleMatch && materialMatch;
   });
 
   const sorted = [...filtered].sort((a, b) => {

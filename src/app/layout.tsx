@@ -26,9 +26,9 @@ export default function RootLayout({
       <body
         className={`bg-[var(--background)] text-[var(--text-primary)] ${workSans.className}`}
       >
-        <Header />
+
         {children}
-        <Footer />
+   
       </body>
     </html>
   );
